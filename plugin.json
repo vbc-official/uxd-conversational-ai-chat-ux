@@ -1,0 +1,17 @@
+{
+  "name": "uxd-conversational-ai-chat-ux",
+  "displayName": "Designing Streaming AI Chat UI, Citations, and Regen/Edit Controls (Thiết kế giao diện Chat AI streaming, trích dẫn nguồn và điều khiển tạo lại)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-conversational-ai-chat-ux",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Streaming AI Chat UI, Citations, and Regen/Edit Controls | Thiết kế giao diện Chat AI streaming, trích dẫn nguồn và điều khiển tạo lại - Thiết kế giao diện AI hội thoại đáng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-conversational-ai-chat-ux (Thiết kế giao diện Chat AI streaming, trích dẫn nguồn và điều khiển tạo lại) to my current task",
+    "Validate inputs and checklist for uxd-conversational-ai-chat-ux"
+  ]
+}
